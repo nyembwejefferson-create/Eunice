@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pour Eunice Kande ✨</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="eni.css" />
+</head>
+<body>
+  <div id="ambient"></div>
+  <div class="progress-bar"><span id="progressFill"></span></div>
+
+  <main class="stage">
+    <!-- CHAPITRE 1 : OUVERTURE -->
+    <section class="slide active" id="slide1">
+      <div class="tag">01 / UNE DÉDICACE SPÉCIALE</div>
+      <h1 class="hero-name">Eunice Kande</h1>
+      <p class="subtitle">
+        Parce qu'il y a des amours qui apaisent, qui élèvent
+        et qui transforment chaque jour en un beau souvenir.
+      </p>
+
+      <div class="glass-trigger" id="startCard">
+        <div class="pulse-ring"></div>
+        <div class="trigger-icon">✦</div>
+        <p class="trigger-text">Touche ici pour découvrir nos instants</p>
+      </div>
+    </section>
+
+    <!-- CHAPITRE 2 : TRANSITION DE PHOTOS -->
+    <section class="slide" id="slide2">
+      <div class="tag">02 / NOS MOMENTS</div>
+      <h2 class="section-title">Merci pour ton amour</h2>
+
+      <div class="gallery-frame">
+        <div class="gallery-viewport" id="galleryViewport">
+          <div class="gallery-slides" id="gallerySlides"></div>
+        </div>
+
+        <div class="gallery-controls">
+          <button class="nav-btn" id="prevPhoto" type="button" aria-label="Photo précédente">‹</button>
+          <div class="gallery-dots" id="galleryDots"></div>
+          <button class="nav-btn" id="nextPhoto" type="button" aria-label="Photo suivante">›</button>
+        </div>
+
+        <div class="gallery-meta">
+          <p class="photo-caption" id="photoCaption"></p>
+          <button class="auto-btn" id="toggleAuto" type="button">Pause</button>
+        </div>
+      </div>
+
+      <p class="letter-snippet">
+        Eunice, merci d'être toi, merci pour ta patience, ta douceur
+        et la façon dont tu fais battre mon cœur un peu plus fort chaque jour.
+      </p>
+
+      <button class="gold-btn" id="toSlide3" type="button">CONTINUER →</button>
+    </section>
+
+    <!-- CHAPITRE 3 : PROMESSE FINALE -->
+    <section class="slide" id="slide3">
+      <div class="tag">03 / POUR TOUJOURS</div>
+      <div class="infinity-glow">∞</div>
+      <h2 class="final-script">Je t'aime, Eunice</h2>
+
+      <div class="quote-card">
+        <p>
+          « Merci de m'aimer comme tu le fais.
+          Si je devais choisir une nouvelle fois,
+          c'est encore vers toi que mon cœur irait. »
+        </p>
+        <span class="signature">— Avec tout mon amour</span>
+      </div>
+
+      <button class="gold-btn outline" id="restartBtn" type="button">REVOIR DEPUIS LE DÉBUT</button>
+    </section>
+  </main>
+
+  <button class="music-fab" id="musicBtn" type="button" aria-label="Musique de fond" title="Musique de fond">♪</button>
+  <span class="music-status" id="musicStatus" aria-live="polite"></span>
+  <audio id="bgMusic" loop preload="auto"></audio>
+
+  <script src="eni.js"></script>
+</body>
+</html>
